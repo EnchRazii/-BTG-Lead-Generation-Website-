@@ -1,0 +1,56 @@
+@keyframes feature-fade {
+  0% {
+    transform: translateY(40px) scale(0.8);
+    opacity: 0;
+  }
+  80% {
+    transform: translateY(-8px) scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-feature-fade {
+  animation: feature-fade 0.8s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+@keyframes zoom-in-up {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) translateY(60px);
+  }
+  80% {
+    opacity: 1;
+    transform: scale(1.05) translateY(-8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-zoom-in-up {
+  animation: zoom-in-up 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+@keyframes flip-up {
+  0% {
+    opacity: 0;
+    transform: rotateX(-90deg) scale(0.7);
+  }
+  80% {
+    opacity: 1;
+    transform: rotateX(10deg) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateX(0deg) scale(1);
+  }
+}
+
+.animate-flip-up {
+  animation: flip-up 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
+}

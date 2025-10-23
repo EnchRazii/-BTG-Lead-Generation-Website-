@@ -1,0 +1,15 @@
+.insurance-partners-slider {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+.insurance-partners-track {
+  display: flex;
+  align-items: center;
+  gap: 6rem;
+  animation: partners-scroll 18s linear infinite;
+}
+@keyframes partners-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

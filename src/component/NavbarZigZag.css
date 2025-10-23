@@ -1,0 +1,31 @@
+/* Wave Animation
+@keyframes wave {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-wave {
+  background-size: 200% 200%;
+  animation: wave 6s linear infinite;
+}
+
+/* Navbar Background Gradient using BTG Colors */
+/* nav.relative.bg-purple-800 {
+  background: linear-gradient(
+    90deg,
+   
+  );
+} */
+
+/* Social Icon Base */
+/* .zigzag-icon {
+  transition: all 0.3s ease;
+} */
+
+
+/* Hover Effect */
+/* .zigzag-icon:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}  */

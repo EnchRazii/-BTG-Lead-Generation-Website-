@@ -1,0 +1,31 @@
+@keyframes price-card {
+  0% {
+    transform: scale(0.85) translateY(40px);
+    opacity: 0;
+  }
+  80% {
+    transform: scale(1.05) translateY(-8px);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-price-card {
+  animation: price-card 0.8s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+.price-card {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  box-shadow: 0 8px 32px 0 rgba(23, 78, 166, 0.18);
+  transition: transform 0.3s cubic-bezier(0.4,0,0.2,1), box-shadow 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+.price-card:hover {
+  transform: scale(1.04) translateY(-6px);
+  box-shadow: 0 16px 40px 0 rgba(23, 78, 166, 0.22);
+}

@@ -1,0 +1,20 @@
+.CuratedContent-tabs button {
+  box-shadow: 0 2px 8px 0 rgba(23, 78, 166, 0.08);
+}
+
+.CuratedContent-tabs button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #2563eb33;
+}
+
+.CuratedContent-slider {
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+
+.CuratedContent-experts img {
+  transition: box-shadow 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+.CuratedContent-experts img:hover {
+  box-shadow: 0 4px 16px 0 #2563eb44;
+}

@@ -1,0 +1,47 @@
+/* Slide-in animation */
+@keyframes slidein-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slidein-left {
+  animation: slidein-left 1.2s ease-out forwards;
+}
+
+/* Hero Overlay Gradient using BTG colors */
+section.relative::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    #2563EB 0%,   /* Trust Blue */
+    #10B981 50%,  /* Growth Green */
+    #F97316 100%  /* Action Orange */
+  );
+  opacity: 0.8;
+  z-index: 1;
+}
+
+/* Button Colors (BTG Palette) */
+section button {
+  background-color: #F97316; /* Action Orange */
+  color: #FFFFFF;
+  transition: all 0.3s ease;
+}
+
+section button:hover {
+  background-color: #2563EB; /* Hover: Trust Blue */
+  transform: scale(1.05);
+}
+
+/* Highlight Text Colors */
+h1 span.text-yellow-400 {
+  color: #10B981; /* Change BTG highlight to Growth Green */
+}
